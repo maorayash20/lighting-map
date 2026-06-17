@@ -1,0 +1,10 @@
+{
+  "name": "lighting-map-server",
+  "version": "1.0.0",
+  "description": "Municipal lighting / cameras / LoRa map with shared persistence",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2" }
+}
