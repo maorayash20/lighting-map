@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: lighting-map
+    runtime: node
+    buildCommand: npm install
+    startCommand: node server.js
+    disk:
+      name: data
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: DATA_FILE
+        value: /app/data/kv.json
+      - key: EDIT_PASSWORD
+        sync: false
